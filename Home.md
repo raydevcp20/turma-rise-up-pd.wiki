@@ -1,1 +1,1 @@
-Welcome to the turma-rise-up-pd wiki!
+Welcome to the example wiki!
